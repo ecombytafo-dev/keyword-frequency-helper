@@ -103,7 +103,7 @@ Marketplace sellers and VAs writing or auditing listing titles, bullets and desc
 
 - [ ] CSV batch mode for analysing many listings at once
 - [ ] Competitor listing comparison
-- [ ] Web version in the [Ecom Tools Hub](https://ecombytafo-dev.github.io/ecom-tools-hub/)
+- [x] Web version in the [Ecom Tools Hub](https://ecombytafo-dev.github.io/ecom-tools-hub/#keywords) (tool 7, Keyword Frequency Checker)
 
 ## Author
 
